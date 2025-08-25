@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #FADADD;
+            text-align: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-size: 0.9em;
+            color: #333;
+        }
+
+        header {
+            background-color: aqua;
+            text-align: center;
+            font-size: 0.9em;
+            color: #333;
+        }
+
+        footer {
+            background-color: #f0f0f0;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #333;
+        }
+
+        form {
+            width: 400px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+
+</head>
+
+<body>
+    <header id="header1">Welcome to our website – your go-to place for quality and simplicity.🛍️ Fashion-focused:
+
+        "Step into style with our latest arrivals — where effortless fashion meets everyday comfort. From chic
+        essentials to bold statement pieces, find your next favorite look right here."
+
+        💄 Beauty or skincare:
+
+        "Glow begins here. Explore beauty products that are clean, effective, and made to love your skin. Because you
+        deserve skincare that works and makeup that feels like magic."
+
+        🎁 Gifts or lifestyle:
+
+        "Beautiful things for beautiful moments. From thoughtful gifts to everyday luxuries, our curated collection
+        brings a touch of charm and elegance to everything you love."</header>
+    <nav>
+        <ul>
+            <li>
+                <a href="https://www.myntra.com/shop/men">Home</a>
+            </li>
+            <li>
+                <a href="https://www.myntra.com/about">About</a>
+            </li>
+            <li>
+                <a href="https://www.myntra.com/products">Product</a>
+            </li>
+            <li>
+                <a href="https://www.myntra.com/prices">Price</a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <article>
+            <div>
+                <img src="OIP.jpg" alt="Flower">
+                <figcaption>fig:1</figcaption>
+            </div>
+            In a world filled with distractions, simplicity in design stands out. A clean, well-structured interface not
+            only looks professional but also improves the user experience.
+            Simple designs are easier to navigate, quicker to load, and more accessible to a wider audience.
+        </article>
+        <article>
+            Whether you’re creating a website, an app, or a printed brochure, the key is to focus on clarity. Use
+            whitespace effectively,
+            choose a minimal color palette, and highlight only the most essential elements.
+        </article>
+    </main>
+
+    <aside>
+        <h3>Did You Know?</h3>
+        <p>Simple designs load faster and improve user retention by up to 30%.</p>
+
+    </aside>
+    <form onsubmit="this.style.backgroundColor='#87CEEB'">
+        <fieldset>
+            <legend>Feedback</legend>
+
+            <nav>
+                <p>
+                    <label for="FirstName">FirstName : </label>
+                    <input type="text" placeholder="FirstName" name="firstname" id="Firstname" required>
+                </p>
+                <p>
+                    <label for="MiddleName">MiddleName : </label>
+                    <input type="text" placeholder="MiddleName" name="MiddleName" id="MiddleName" required>
+                </p>
+                <p>
+                    <label for="LastName">LastName : </label>
+                    <input type="text" placeholder="LastName" name="LastName" id="LastName" required>
+                </p>
+            </nav>
+            <p>
+
+                <label for="Female">Female : </label>
+                <input type="radio" placeholder="Female" name="Gender" id="female" required checked>
+                <label for="Male">Male : </label>
+                <input type="radio" placeholder="male" name="Gender" id="male" required>
+                <label for="others">Others : </label>
+                <input type="radio" placeholder="Others" name="Others" id="others" required>
+
+            </p>
+            <p>
+                <label for="DOB">DOB : </label>
+                <input type="date" placeholder="DOB" name="DOB" id="DOB" required>
+            </p>
+
+            <p>
+                <label for="Email">Email : </label>
+                <input type="email" placeholder="xyz@saksoft.com" name="Email" id="Email" required>
+            </p>
+
+            <p>
+                <label for="Age">Age : </label><br>
+                <input type="range" placeholder="Age" id="Age" min="15" max="40" value="15" required
+                    oninput="ageRange.value=this.value">
+                <output id="ageRange">15</output>
+            </p>
+            <p>
+                <label for="Address">Address : </label>
+                <adress>
+                    <textarea type="text" placeholder="Address" name="Adress" id="Adress" required></textarea>
+                </adress>
+
+            </p>
+
+            <p>
+                <label for="PhoneNumber">Phone No : </label><br>
+                <input name="tel" placeholder="000-000-0000" id="PhoneNumber" rows="4" cols="40" required>
+
+            </p>
+            <label for="Country">Country: </label>
+            <select name="country">
+                <option value="India" selected>India</option>
+                <option value="China">China</option>
+                <option value="USA">USA</option>
+                <option value="Pakistan">Pakistan</option>
+                <option value="United states">United states</option>
+            </select><br>
+
+            <label for="Confirmation">How is the training </label><br>
+            <label for="yes">Yes</label>
+            <input type="checkbox" checked>
+            <label for="No">No</label>
+            <input type="checkbox">
+            <br>
+
+            <a href="https://www.google.com" target="_blank">Google</a>
+
+            </p>
+
+            <button type="submit" [disabled]="!form.form.valid">
+                Save and Submit
+            </button>
+
+        </fieldset>
+
+
+    </form>
+    <footer>Thank you for visiting. Connect with us for updates and support</footer>
+
+</body>
+
+</html>
